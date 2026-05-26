@@ -55,12 +55,18 @@ buscador.addEventListener("input", () => {
 });
 
 
-// MODO OSCURO
-
-const modoBtn = document.getElementById("modoBtn");
-
 modoBtn.addEventListener("click", () => {
 
     document.body.classList.toggle("dark");
+
+    if(document.body.classList.contains("dark")){
+
+        modoBtn.textContent = "☀️ Modo Claro";
+
+    }else{
+
+        modoBtn.textContent = "🌙 Modo Oscuro";
+
+    }
 
 });
